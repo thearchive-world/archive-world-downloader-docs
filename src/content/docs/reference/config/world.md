@@ -28,7 +28,7 @@ The screen lists the curated game rules below the master toggle. The exact set s
 | Daylight Cycle | Advance the time of day. The safe set turns this off, so the sun holds in place. A downloaded world always opens at noon, whatever this rule is set to. |
 | Mob Griefing | Let mobs change blocks, such as Creeper craters and Endermen moving blocks. The safe set turns this off. |
 | Weather Cycle | Advance the weather. The safe set turns this off, so the weather holds. |
-| Fire Spread | Let fire spread to nearby blocks, out to a set distance from a player. The safe set turns this off. Turning the row on restores your Minecraft version's own default distance. |
+| Fire Spread | Let fire spread to nearby blocks. The safe set turns this off. Turning the row on restores your Minecraft version's default: from 1.21.11 fire spreads within a set distance of a player, and on older versions it spreads freely. |
 | Vines Spread | Let vines grow onto new blocks. The safe set turns this off. |
 | Trader Spawning | Spawn Wandering Traders. The safe set turns this off. |
 | Patrol Spawning | Spawn Pillager patrols. The safe set turns this off. |
