@@ -9,7 +9,7 @@ Contributions are welcome. The canonical contributor guide is the [CONTRIBUTING.
 
 - [Build the mod](https://github.com/thearchive-world/archive-world-downloader/blob/dev/CONTRIBUTING.md#building) and try a change. `./gradlew build` compiles it and runs the checks. Then run a dev client to test the change in game.
 - [File an issue](https://github.com/thearchive-world/archive-world-downloader/blob/dev/CONTRIBUTING.md#reporting-issues) for a bug or a request. The issue templates ask for the details a report needs to be actionable.
-- [Open a pull request](https://github.com/thearchive-world/archive-world-downloader/blob/dev/CONTRIBUTING.md#pull-requests) once the build passes. Keep it focused on one change and base it on the `dev` branch.
+- [Open a pull request](https://github.com/thearchive-world/archive-world-downloader/blob/dev/CONTRIBUTING.md#pull-requests) once the build passes, on the branch that section names.
 
 ## Translate the mod
 
