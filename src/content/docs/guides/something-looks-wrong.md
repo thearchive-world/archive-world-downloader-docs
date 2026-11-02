@@ -13,6 +13,10 @@ A download that ends badly says so on screen in one of a few ways. Find the one 
 - It says **"Save failed"**: ["Save failed"](/guides/download-failed/#save-failed).
 - It shows a **"⟲ Recover"** chip: [after a crash](/guides/download-failed/#after-a-crash).
 
+## Your inventory is gone after opening a download
+
+A download made with an older version of the mod can lose your inventory, Ender Chest and mount the first time it opens on Minecraft 26.1 or later. [Open an older download on Minecraft 26.1 or later with your inventory](/guides/open-on-newer-minecraft/#if-your-inventory-is-already-gone) says how to get them back.
+
 ## A container still has an outline
 
 The same outline means two different things depending on what you did. One you never opened is simply still waiting; one you did open and it stayed outlined anyway was missed, and a second open saves it.

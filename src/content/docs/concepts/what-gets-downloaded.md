@@ -76,6 +76,12 @@ A downloaded world is a normal singleplayer world. It opens in the vanilla game 
 
 The mod's own records sit in a `wdl/` subfolder of the world. That folder holds the download report and the mod's bookkeeping, and vanilla Minecraft never looks inside it. It is there for you, not for the game. What each file in it holds is listed in [The wdl/ folder](/reference/wdl-folder/).
 
+### An older download on Minecraft 26.1 or later
+
+The first time Minecraft 26.1 or later opens an older world, it upgrades the folder and deletes the old one. A download made on Minecraft 1.21.11 or older with Archive World Downloader 1.3.0 or earlier keeps your player in the world's main save file, stamped with your account. A world Minecraft made itself has a player file of its own to go with that stamp, so the upgrade removes your player from the main save file and writes no new file. Terrain plays no part in this, so the world itself is fine.
+
+A copy from before that first open is then the only place your inventory, Ender Chest and mount remain. The steps are in [open an older download on Minecraft 26.1 or later with your inventory](/guides/open-on-newer-minecraft/).
+
 ## Bobby
 
 Bobby caches the terrain you have already explored so it stays drawn after you move out of the server's range. That cached terrain is Bobby's own stored copy, not something the server sent again.

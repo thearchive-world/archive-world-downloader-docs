@@ -27,6 +27,8 @@ Both confirmations name the clean backup the folder will be replaced with: the `
 
 While it works, the status reads **"Restoring `<name>`..."** with your folder's name. When it finishes, a **"Restore complete"** message confirms: *Restored `<name>` from its backup.* The downloads screen cleans up any leftover staging files for you the next time you open it.
 
+A backup of a download from Archive World Downloader 1.3.0 or earlier brings back the state that [loses your items on Minecraft 26.1 or later](/guides/open-on-newer-minecraft/). Before you open it on those versions, [go back to the version that made the download](/guides/open-on-newer-minecraft/#go-back-to-the-version-that-made-the-download) and follow the steps there.
+
 ## When Restore is refused
 
 Restore checks the world again the moment you confirm, so a stale button cannot do the wrong thing. If something has changed, it stops without touching the folder and shows a **"Restore blocked"** message with the reason. Every refusal and its message is listed in [when an action is blocked](/reference/downloads-screen/#when-an-action-is-blocked); in every one of those cases your folder is left exactly as it was.

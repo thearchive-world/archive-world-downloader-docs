@@ -43,7 +43,7 @@ The [download report](/reference/wdl-folder/) in the world's `wdl/` folder names
 
 ## Resume on the version that made the download
 
-Resume with the Minecraft version the download was made with, not a newer one. The merge keeps what you already saved in the older version's form, and nothing ever converts it. What the newer version changed can then come out wrong in those chunks. Opening a finished download on a newer version is fine.
+Resume with the Minecraft version the download was made with, not a newer one. The merge keeps what you already saved in the older version's form, and nothing ever converts it. What the newer version changed can then come out wrong in those chunks. Opening a finished download on a newer version is fine. To open an older one on Minecraft 26.1 or later, first follow [Open an older download on Minecraft 26.1 or later with your inventory](/guides/open-on-newer-minecraft/).
 
 ## Backups
 
