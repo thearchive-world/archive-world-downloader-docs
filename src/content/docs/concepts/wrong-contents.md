@@ -9,6 +9,8 @@ Five things break that. None is a defect waiting on a fix. All five come out of 
 
 One further case comes from your own side rather than the server's. A mod that lets you join a server running an older version of Minecraft translates the world before your client ever sees it, and a download saves that translation. See [joining a server older than your client](/concepts/other-mods/#joining-a-server-older-than-your-client).
 
+A server network that moves you between servers without a reconfiguration screen can also mix them into one download. On Minecraft 1.10.2 to 1.12.2 with Forge, such a switch can turn some blocks into air. See [a network that moves you between servers](/concepts/what-gets-downloaded/#a-network-that-moves-you-between-servers).
+
 ## A server can answer your click with a screen of its own
 
 Your client is never told what a Chest holds until you open it, and it is never told which block the screen in front of you came from. It gets a screen with a number of slots and a title. Nothing in that names a block. So the mod matches the screen against the block you clicked: a 27-slot screen opening on a Chest is that Chest's contents, and they are saved into that Chest.
