@@ -1,9 +1,9 @@
 ---
 title: The download HUD
-description: "What each part of the Archive World Downloader HUD means: the dot, the timer, the three counts, the peek key, the bar the save draws and its stages, and the frame left behind when a download finishes."
+description: "What each part of the Archive World Downloader HUD means: the dot, the timer, the three counts, the peek key, the bar the save draws and its stages, the \"Finishing the download\" screen, and the frame left behind when a download finishes."
 ---
 
-While a download runs, the mod draws a short status line on screen. It is what you watch for the whole download: it says the download is running, how long it has been going, and how much it has saved. This page names each part of it.
+While a download runs, the mod draws a short status line on screen. It is what you watch for the whole download: it says the download is running, how long it has been going, and how much it has saved. This page names each part of it, and the **"Finishing the download"** screen.
 
 Where the HUD sits and how it is drawn are yours to set. The HUD section of the [Interface reference](/reference/config/interface/) covers the anchor, the offset, the background panel, and the rest.
 
@@ -44,6 +44,12 @@ Stop the download and the dot turns gray. A bar appears under the line, labeled 
 - **"compressing"** writes the shareable `.zip` beside the folder. It runs only with **"Backup After Downloading"** on, and it is skipped when the save hit an error.
 
 The percentage belongs to the stage rather than to the save as a whole. It fills to 100, then starts again at 0 under the next label, up to three times. The first stage also tends to open well above 0, because the mod has been writing to disk all along and most of that work is already done by the time you stop.
+
+## Leaving while the save runs
+
+On Minecraft 1.10.2 to 1.20.2 with Forge, a **"Finishing the download"** screen shows if you leave while the download is still writing your world. It stays until the world is saved.
+
+If the save makes no progress for ten seconds, a **"Continue Without Waiting"** button appears. Clicking it opens the menus while the save carries on.
 
 ## The frame left behind
 

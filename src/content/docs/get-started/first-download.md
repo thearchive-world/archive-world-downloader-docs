@@ -43,7 +43,7 @@ With the default settings, the mod also writes a `.zip` copy of the finished wor
 
 ## Find your world
 
-Leave the server and open Singleplayer. The new world is in the list under the name you gave the download, with the date added to it by default, so downloads made on different days sit side by side. Open it like any other world and explore your copy.
+Leave the server and open Singleplayer. On Minecraft 1.10.2 to 1.20.2 with Forge, a **"Finishing the download"** screen may show first; wait for it to close ([leaving while the save runs](/reference/hud/#leaving-while-the-save-runs)). The new world is in the list under the name you gave the download, with the date added to it by default, so downloads made on different days sit side by side. Open it like any other world and explore your copy.
 
 ![The downloaded world in the singleplayer world list](../../../assets/first-download-world.png)
 
