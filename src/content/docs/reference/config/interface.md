@@ -29,7 +29,7 @@ The rows below **Outline by Download Status** gray out when it is off.
 
 | Setting | Config key | Type | Default | Effect |
 | --- | --- | --- | --- | --- |
-| Outline by Download Status | `renderUnsavedOutline` | Toggle | true | Outline containers you have not opened yet this download, so you can see which ones still need opening. Each outline clears as you open its container. |
+| Outline by Download Status | `renderUnsavedOutline` | Toggle | true | Outline containers you have not opened yet this download, so you can see which ones still need opening. A container you open stays outlined if this download can't save it. |
 | Outline Render Distance | `outlineDistance` | Slider (1 to 256 blocks) | 96 | How far the container outline reaches from you, in blocks. |
 | Missing Container Color | `unscannedColor` | Color enum (RED, VIOLET, TEAL, AMBER, YELLOW, BLUE, REDDISH_PURPLE, WHITE) | RED | Outline color for a container still missing from the save. |
 | Recovered Container Color | `recoveredColor` | Color enum (same set) | VIOLET | Outline color for a container recovered from a prior download. |

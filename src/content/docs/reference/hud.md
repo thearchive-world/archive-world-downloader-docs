@@ -31,7 +31,7 @@ Each one counts distinct things the download recorded, rather than how many time
 
 - **"chunks"** counts the chunks the download has recorded. A chunk you cross twice counts once. Every dimension adds to the same number, so walking into the Nether keeps the count climbing rather than starting a new one.
 - **"entities"** counts the mobs, Item Frames, Paintings, and other entities recorded, each one once however often it comes back into view. Players are left out, and a passenger counts with whatever it is riding rather than on its own. With **"Entities"** off it stays at 0.
-- **"containers"** counts the containers whose contents are recorded. A double chest counts as one, and every Ender Chest shares an inventory, so they count as one however many you open.
+- **"containers"** counts the containers whose contents are recorded. A double chest counts as one, and every Ender Chest shares an inventory, so they count as one however many you open. A newly placed container that **"Keep Chunks Current"** keeps out of this download is not counted. Nor is a Lectern whose new book it keeps out. That happens at OFF, or at NEARBY in an area you have left; see [Download settings](/reference/config/download/#contents). A double chest whose new half it keeps out still counts once if its other half is saved.
 
 All three count what the mod recorded, not what reached disk. A chunk whose write fails later is still in the number. What reports that is the chat line and the **"Partial"** chip on the download's row. See [when a download fails](/guides/download-failed/).
 

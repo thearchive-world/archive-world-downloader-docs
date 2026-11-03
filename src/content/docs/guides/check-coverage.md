@@ -10,16 +10,16 @@ While a download records, two in-game aids show what is already saved and what s
 Do this while the download is still running, before you disconnect.
 
 1. Walk back into the amber area, close enough for the server to send its entities. Those chunks turn teal as the entities arrive.
-2. Open every outlined container and villager you pass. Each outline clears as you open it.
+2. Open every outlined container and villager you pass. Each outline clears as you open it, apart from the few cases below.
 3. Check the map again. Anything still amber has not been covered.
 
 The rest of this page explains what each outline and each tone means, and the few cases where an outline will not clear.
 
 ## Container outline
 
-Containers you have not opened yet this download are outlined in the world, in red by default. Open a container to save its contents, and its outline clears. The outline reaches only so far around you, so an outlined Chest is one you can still walk over to and open.
+Containers you have not opened yet this download are outlined in the world, in red by default. Open a container to save its contents, and its outline clears, unless this download can't save it; see [an outline that will not clear](#an-outline-that-will-not-clear). The outline reaches only so far around you, so an outlined Chest is one you can still walk over to and open.
 
-Chests, Barrels, Shulker Boxes, Furnaces, Hoppers, and every other container that opens a screen are outlined, and so are Ender Chests. A double chest is outlined as one box and clears as one. Every Ender Chest shares one inventory, so opening any of them saves it and clears the outline on all of them. A Lectern is outlined only while it holds a book, and clears when you open it to read.
+Chests, Barrels, Shulker Boxes, Furnaces, Hoppers, and every other container that opens a screen are outlined, and so are Ender Chests. A double chest is outlined as one box and clears as one. Every Ender Chest shares one inventory, so opening any of them saves it and clears the outline on all of them. A Lectern is outlined only while it holds a book, and clears when you open it to read. The exception is a Lectern given a book in an area **Keep Chunks Current** does not refresh. If the download's copy shows it with no book, it stays outlined, as covered below.
 
 ### Containers that something carries
 
@@ -42,7 +42,7 @@ A villager with trades to offer is outlined the same way, and its outline clears
 
 These outlines follow the **Entities** setting like the carried containers above, and saving the trades needs **Containers** on as well. With **Entities** on and **Containers** off a tradeable villager stays outlined while opening it saves nothing, the stuck outline those containers leave in that combination, cleared the same way. A villager whose chunk was never saved loses the trades you opened and is reported as a partial download, like a vehicle whose surroundings went unsaved; walk back to it while you are still there, and the chunk saves the villager with its trades.
 
-### A red outline that will not clear
+### An outline that will not clear
 
 A Chiseled Bookshelf opens no screen, so the mod cannot read its books the way it reads a Chest. A slot is saved when you put a book into it yourself. To save a shelf someone else filled, take each book out and put it back. The outline clears once every occupied slot is saved.
 
@@ -50,9 +50,11 @@ Three more things carry contents the mod cannot read any other way, and each is 
 
 A Jukebox or a Beehive that was already in the world when you arrived is the one case with no remedy. The mod can record only a disc you put in yourself and a hive you place yourself, and neither block is ever outlined, so a Jukebox spinning a disc in someone else's base is saved empty with nothing to tell you.
 
+A newly placed container can stay outlined after you open it, when **Keep Chunks Current** is at Off, or at Nearby in an area you have left. The same goes for a Lectern you put a book on there. Going to another dimension and back counts as leaving. The first time this happens after you start or resume the download, a chat line says so as you close the container, unless **"Show Chat Messages"** is off. To save it, resume this download later and open the container again. Which containers this covers is in the [Download reference](/reference/config/download/#contents).
+
 ### An outline that stays after you opened it
 
-An outline that stays after you did open the container is a different case, and one that clears on a second try. Close the container and look at it: if the outline is gone, the contents are in the download, and if it is still there, nothing was saved.
+An outline that stays after you did open the container is one of two cases. If a chat line said the container won't be saved as it is now, it is the case above. So is a container in the same situation that got no line, since the line comes only once. Neither a second open nor the wait below clears that outline. Any other outline that stays means the open was missed, and a second open after the wait clears it. Close the container and look at it: if the outline is gone, the contents are in the download, and if it is still there, nothing was saved.
 
 Twenty seconds without right-clicking a container clears the stale click, and everything you open after that records normally. Give it half a minute to be safe. Opening a container during the wait starts it over, so leave the containers alone until the time is up. Then go back and open the containers that stayed outlined, and each outline clears as you do.
 

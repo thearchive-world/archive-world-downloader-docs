@@ -19,10 +19,11 @@ A download made with an older version of the mod can lose your inventory, Ender 
 
 ## A container still has an outline
 
-The same outline means two different things depending on what you did. One you never opened is simply still waiting; one you did open and it stayed outlined anyway was missed, and a second open saves it.
+The same outline means different things depending on what you did. One you never opened is still waiting. One you opened that stayed outlined was usually missed, and a second open saves it. The exception can be a newly placed container, or a Lectern given a book, in an area **Keep Chunks Current** does not refresh. A second open does not save that one, but opening it again after a later resume does.
 
 - You never opened it: [container outline](/guides/check-coverage/#container-outline).
 - You opened it and the outline stayed: [when a container you opened is not saved](/concepts/what-gets-downloaded/#when-a-container-you-opened-is-not-saved).
+- A chat line said **"this container won't be saved as it is now"**, or it was newly placed with **Keep Chunks Current** at Off or Nearby: [an outline that will not clear](/guides/check-coverage/#an-outline-that-will-not-clear).
 
 ## A villager still has an outline
 
