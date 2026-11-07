@@ -34,5 +34,6 @@ A villager with trades is outlined until you open them. One you never opened is 
 A refused resume changes nothing, and a downloaded Map that looks odd is usually behaving as designed. Find the one you saw.
 
 - It says **"Resume blocked"** or **"Can't resume"**: [restore a download you opened in singleplayer](/guides/restore-download/).
+- It says **"Different Minecraft version"**: [resume on the version that made the download](/guides/resume-download/#resume-on-the-version-that-made-the-download).
 - A Map says **"Locked"**: [why downloaded Maps are locked](/concepts/maps/#why-downloaded-maps-are-locked).
 - You got a **"Different map ID scheme"** warning: [resume an interrupted download](/guides/resume-download/#a-different-map-id-scheme-warning).

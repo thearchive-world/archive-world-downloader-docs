@@ -97,6 +97,7 @@ The mod refuses an action rather than doing something you did not intend. Each r
 | Download blocked | *Still restoring the download. Try again when it's done.* | Wait for the restore to finish. |
 | Download blocked | *Still cleaning up an earlier restore. Try again when it's done.* | Wait for the cleanup to finish. |
 | Can't resume | *This world was opened in singleplayer and may contain generated (non-server) chunks. Start a fresh download instead of resuming.* | Start a fresh download. When a clean backup exists you never see this: the resume offers [Restore](/guides/restore-download/) instead. |
+| Different Minecraft version | *This download was made with Minecraft `<version>`. Resume it on that version, or start a fresh download.* | Resume it on the version that made it, or start a fresh download. See [Resume on the version that made the download](/guides/resume-download/#resume-on-the-version-that-made-the-download). |
 | Name in use | *"`<name>`" is taken by something that isn't a download.* | Choose another name, or move that folder aside. Typing the name yourself adds that advice to the message. |
 | Download missing | *The download folder "`<name>`" no longer exists.* | It was moved or deleted outside the game. |
 | Cleanup pending | *An earlier restore left unfinished cleanup for that name. Open the Downloads screen to finish it, or wait for the cleanup to complete.* | Open this screen, which starts the cleanup. |
