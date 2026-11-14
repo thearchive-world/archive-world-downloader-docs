@@ -70,6 +70,8 @@ The Chiseled Bookshelf, the Jukebox, the placed Shulker Box, and the placed Beeh
 
 A container outlined in violet was saved by an earlier session of this download, not this one. It is already in the save, so you do not need to open it again. Opening it anyway brings its contents up to date.
 
+A double chest made by placing a Chest beside a saved one shows red, in this session and later ones, whoever placed the Chest. Open it to save the new half. A Chest you opened and found empty is violet in later sessions. Leave it. In a download made with Archive World Downloader 1.3.0 or earlier, a double chest with items in only one of its two Chests shows red. Open it once.
+
 Put a book into a Chiseled Bookshelf that an earlier session saved and it turns from violet to red. Saving that shelf again replaces its stored books rather than adding to them. The red warns that the slots the earlier session saved are at risk until you save the shelf again.
 
 To change either color, see **"Missing Container Color"** and **"Recovered Container Color"** in the [Interface reference](/reference/config/interface/).
