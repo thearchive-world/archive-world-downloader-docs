@@ -27,7 +27,7 @@ A vehicle you were riding when you stopped the download is saved with you rather
 
 A mount you rode between dimensions is a case of its own, and it leaves a copy behind in the dimension you left. See [a mount you ride between dimensions is saved in both](/concepts/wrong-contents/#a-mount-you-ride-between-dimensions-is-saved-in-both).
 
-Break a Minecart after you opened it, or lose the animal you opened, and the download keeps it anyway. Your client is told the entity is gone, and never told whether that means killed or merely out of range, so the mod holds what it has and writes it at the last place it saw it.
+Break a Minecart after you opened it and the download keeps it anyway. Your client is told the Minecart is gone, and never told why, so the mod holds what it has and writes it at the last place it saw it. A chested animal you opened that is killed while you watch is left out of the download, Chest and all. A killed mob is still kept in a few cases; see [a mob or item that vanishes can stay in the copy](/concepts/wrong-contents/#a-mob-or-item-that-vanishes-can-stay-in-the-copy).
 
 ## What you emptied stays in the copy
 

@@ -47,7 +47,7 @@ Two kinds of entity are left out, because each would make the range look larger 
 
 Entities the server tracks at a shorter range than the decorations are never used either. They cannot prove the decoration range, because the server stops sending them before that range is reached. Many hostile mobs fall in this group.
 
-None of this changes what gets saved. Every entity the server sends is still saved into your download as normal. This classification only decides which entities help draw the boundary between the two tones.
+None of this changes what gets saved. This classification only decides which entities help draw the boundary between the two tones.
 
 ## A conservative boundary
 

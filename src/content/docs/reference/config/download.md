@@ -3,7 +3,7 @@ title: Download settings
 description: Settings on the Download tab of the Archive World Downloader settings screen.
 ---
 
-The world's terrain is always downloaded. The settings on this tab choose the extra data to include with it and how the finished download is written to disk. The Download tab holds four sections: Contents, Player Data, Output, and Advanced. The Advanced section holds the debug and diagnostic toggles; there is no separate Debug tab. Each table lists the option's config-file key, its type, its default, and its effect. For the routes that open the settings screen, see [Opening the settings screen](/reference/commands/). Some rows do not appear on every Minecraft version; [Supported versions](/reference/versions/) lists them.
+The world's terrain is always downloaded. The settings on this tab choose the extra data to include with it and how the finished download is written to disk. The Download tab holds five sections: Contents, Mobs, Player Data, Output, and Advanced. The Advanced section holds the debug and diagnostic toggles; there is no separate Debug tab. Each table lists the option's config-file key, its type, its default, and its effect. For the routes that open the settings screen, see [Opening the settings screen](/reference/commands/). Some rows do not appear on every Minecraft version; [Supported versions](/reference/versions/) lists them.
 
 ## Contents
 
@@ -16,7 +16,6 @@ The world's terrain is always downloaded. The settings on this tab choose the ex
 | Lock Downloaded Maps | `lockDownloadedMaps` | Toggle | true | Lock downloaded Maps so they keep their picture. Disabling lets a held Map repaint from the surrounding world, which is blank under the default VOID. This row is not shown on 1.13.2 and older, which have no Map lock. |
 | Protect Saved Maps | `remapMapIds` | Toggle | true | Re-key filled Maps to stable IDs so a server that renumbers map IDs cannot mislink them when you resume. Disabling keeps the original server map IDs in the download. |
 | Skip Empty Chunks | `skipVoidChunks` | Toggle | false | Skip a completely empty downloaded chunk to save space. A chunk holding anything at all is kept. |
-| Keep Mobs from Despawning | `forceMobPersistence` | Toggle | false | Keep every downloaded mob from despawning, including ordinary mobs that would naturally despawn. Name-tagged mobs survive the open regardless. |
 
 **Keep Chunks Current** on OFF also leaves out the four kinds of content that are saved from your own right-click: the books you put into a Chiseled Bookshelf, a disc you put into a Jukebox, what a Shulker Box holds at the moment you place it, and the Bees in a Beehive you place. Each is confirmed against a refreshed block state before it is written, and OFF never refreshes one. OFF also hides the outline on a Chiseled Bookshelf still missing from the save, rather than leave a to-do that cannot clear.
 
@@ -37,6 +36,59 @@ Nothing else on rails or water carries a container. A Minecart with a Furnace, o
 ### Villager trades
 
 A villager's trades are saved when you open its trade screen, and this needs both **Entities** and **Containers** on, like the carried containers above. An adult villager with a profession and a Wandering Trader are outlined until their trades are saved; a baby, an unemployed villager, or a nitwit has nothing to trade and is never outlined. The outline follows **Entities**, so with **Entities** on and **Containers** off a tradeable villager stays outlined while opening it saves nothing. How the outline behaves is in [check what you actually saved](/guides/check-coverage/#villagers-with-trades).
+
+## Mobs
+
+| Setting | Config key | Type | Default | Effect |
+| --- | --- | --- | --- | --- |
+| Clean Up Mobs When Standing Still | `cleanUpMobsWhenStill` | Toggle | true | Stop saving despawning mobs that go out of view after you stay in one place for 90 seconds. Moving up to 8 blocks still counts as staying. A mob that only moved out of view is left out too. Named mobs are always kept. Turn this off on a server that hides mobs behind walls. Its rules are listed under [Clean Up Mobs When Standing Still](#clean-up-mobs-when-standing-still). How it works, and what it can lose, is in [Mobs left out after you stand still](/concepts/mob-cleanup/). |
+| Keep Mobs from Despawning | `forceMobPersistence` | Toggle | false | Keep every downloaded mob from despawning in the opened world, ordinary ones included. It does not switch off **Clean Up Mobs When Standing Still**. |
+
+### Clean Up Mobs When Standing Still
+
+You count as staying in one place while you are within 8 blocks of the spot where the wait began, measured in a straight line that counts height. Move farther than that and the wait starts again from where you now stand.
+
+The wait is 1,800 ticks of the server's clock: 90 seconds on a server running at full speed. A lagging server takes longer, and a server an operator has sped up gets there sooner.
+
+Once the wait is over, a mob of an everyday kind that goes out of view is left out of the download, unless it matches a case under [Mobs it keeps](#mobs-it-keeps). Everyday kinds are the ones Minecraft spawns by itself and lets despawn: most monsters, such as Zombies, Skeletons, Creepers, Spiders, Witches, Pillagers, Piglins, and Phantoms, and also Bats, fish, and Squid. Other kinds, such as Cows, Villagers, Bees, and Dolphins, are never left out.
+
+A change to this setting in the settings screen during a download applies to that download when you close the screen. Switching it off stops the cleanup. Switching it on does not clean out mobs the download already kept. A hand edit of it in the config file takes effect at your next download, or the next time you save a change in the settings screen.
+
+#### When the wait starts again
+
+The wait also starts again when:
+
+- you join, respawn, change dimension, or the End credits start
+- the server changes its view distance
+- the server's clock jumps or goes backward
+- the setting goes from off to on, or one of the cases under [When it does nothing](#when-it-does-nothing) ends
+- your game sends its settings to the server. On Minecraft 1.21.1 and older that is every change you make in the options screens, and keys such as F11. From 1.21.3 it is the first time your options are saved after you join, and after that only a change to a setting the server is told about.
+
+#### Mobs it keeps
+
+A mob is kept when:
+
+- it has a name
+- it is tamed
+- it wears a Saddle or has armor in its body slot
+- it came from a bucket
+- it is riding something, or it is on a Lead
+- it holds or wears gear its kind never spawns with
+- it is an Enderman carrying a block
+- your client saw it pick an item up
+- the server hid it and showed it again while you stayed, unless it is a Bat
+
+Some of these can miss. The gear check skips the off hand and does not cover every kind. On some older servers, a mob riding something or on a Lead is not always recognized. In rare timing cases, a pick-up or a hide and show goes unnoticed.
+
+#### When it does nothing
+
+The setting never leaves a mob out:
+
+- in replay playback, in ReplayMod or Flashback
+- in Spectator mode
+- while you are dead
+- while you ride another player
+- while you ride a Minecart in a world with the **"Minecart Improvements"** experiment on
 
 ## Player Data
 
@@ -75,7 +127,7 @@ The last two rows are diagnostic; leave them off for normal play.
 
 ## When a change takes effect
 
-Settings that decide what gets saved are read once, when a download starts. Changing one while it runs has no effect until the next one. Settings that only change what you see apply as soon as you save them: the coverage overlay and its two colors, the outline's colors and render distance, and the HUD options.
+Settings that decide what gets saved are read once, when a download starts. Changing one while it runs has no effect until the next one. The exception is [Clean Up Mobs When Standing Still](#clean-up-mobs-when-standing-still), which applies to a running download. Settings that only change what you see apply as soon as you save them: the coverage overlay and its two colors, the outline's colors and render distance, and the HUD options.
 
 ## The config file
 

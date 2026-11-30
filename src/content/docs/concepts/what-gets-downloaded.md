@@ -20,7 +20,7 @@ The terrain around you is always saved. It is the one thing a download never lea
 Everything else is a kind of data the mod records as it reaches your client while a download runs:
 
 - Containers you open. A Chest, Barrel, or Shulker Box records its contents at the moment you open it, and a Lectern records its book when you open it to read. A few things carry contents the client is never sent even then, and those are recorded from your own right-click instead: the books you put into a Chiseled Bookshelf, a disc you put into a Jukebox, and what a Shulker Box or a Beehive holds at the moment you place it. The Jukebox and the Beehive work only for what you do yourself, so a Jukebox already playing or a hive already full of Bees when you arrived is saved empty.
-- Entities in range: mobs, Item Frames and the Maps they carry, Paintings, and other entities, as far out as the server sends them to you. Another player you see nearby is never one of them: Minecraft itself refuses to write player entities into a world, and the mod leaves them out of everything it records, passenger lists included. The one trace a bystander can leave is an absence, because a mount only another player was riding may be missing from the copy.
+- Entities in range: mobs, Item Frames and the Maps they carry, Paintings, and other entities, as far out as the server sends them to you. Another player you see nearby is never one of them: Minecraft itself refuses to write player entities into a world, and the mod leaves them out of everything it records, passenger lists included. The one trace a bystander can leave is an absence, because a mount only another player was riding may be missing from the copy. A mob you kill or an item you pick up while you watch is usually left out. The cases where a killed mob stays are in [when a download can hold the wrong thing](/concepts/wrong-contents/). Once you have stood in one place for a while, everyday mobs that go out of view are left out too. See [mobs left out after you stand still](/concepts/mob-cleanup/).
 - A villager's trades, saved when you open its trade screen. A villager or a Wandering Trader whose trades you open keeps its offers in the download, so it trades the way the one you met did. Opening is what saves them, the rule a Chest follows, and like a Chest an animal carries they need both the Entities and Containers settings on.
 - Your player data: your inventory, and your Ender Chest while you have it open.
 - Filled Maps you saw, so they show their picture in the copy rather than blank.
@@ -40,7 +40,7 @@ Some data never leaves the server, or reaches your client in a form the mod cann
 
 Redstone machinery is a further case: it loads stopped, because the running state never reaches your client. See [why machines and redstone load stopped](/concepts/machines-load-stopped/).
 
-All of that is a gap rather than a mistake. The Chest is empty, the machine is still, and nothing in the copy is wrong. Two cases where a download can hold something wrong instead, one of them on any server running inventory plugins, are covered in [when a download can hold the wrong thing](/concepts/wrong-contents/).
+All of that is a gap rather than a mistake. The Chest is empty, the machine is still, and nothing in the copy is wrong. The cases where a download can hold something wrong instead, one of them on any server running inventory plugins, are covered in [when a download can hold the wrong thing](/concepts/wrong-contents/).
 
 ### When a container you opened is not saved
 

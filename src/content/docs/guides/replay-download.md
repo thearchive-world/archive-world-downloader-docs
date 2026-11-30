@@ -49,3 +49,5 @@ Seeking backward with Flashback rewinds the world and the download follows it. T
 A replay has no real player behind the camera, so the saved world's player is the replay camera. The download spawns you where the camera was when you stopped, which for a spectated flight is the end of the path you followed, not where you started. The saved player's inventory is empty, because the replay recorded what the original player's client received, not the player's own inventory or state.
 
 The world itself is complete. This comes from how replays work, not from a fault in the download. A replay is under the same limit as a live server: the download holds what the recorded client was sent, and nothing more. See [What gets downloaded](/concepts/what-gets-downloaded/).
+
+A download from a replay leaves out some mobs and items, and ReplayMod, its Quick Mode and Flashback differ in which. See [a mob or item that vanishes can stay in the copy](/concepts/wrong-contents/#a-mob-or-item-that-vanishes-can-stay-in-the-copy).

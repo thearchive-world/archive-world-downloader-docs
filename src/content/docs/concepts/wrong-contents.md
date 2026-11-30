@@ -1,6 +1,6 @@
 ---
 title: When a download can hold the wrong thing
-description: "Five limits on how far a downloaded world can be trusted: on a server running inventory plugins a plugin's own screen can be saved as the contents of the block you clicked, downloading two server worlds of the same kind mixes them into one saved world, a mount you ride between dimensions is saved in both of them, and a Minecart with a Chest, or an animal carrying one, keeps the items you take out of it, and a mob you kill or bucket can stay in the copy after it is gone."
+description: "Five limits on how far a downloaded world can be trusted: on a server running inventory plugins a plugin's own screen can be saved as the contents of the block you clicked, downloading two server worlds of the same kind mixes them into one saved world, a mount you ride between dimensions is saved in both of them, a Minecart with a Chest, or an animal carrying one, keeps the items you take out of it, and a mob or item that vanishes can stay in the copy."
 ---
 
 A container in a download holds what your client was shown when you opened it. On most servers that is all there is to it. What you saw in the Chest is what the copy holds.
@@ -57,10 +57,16 @@ Nothing warns you while it happens, and nothing in the download report marks it.
 
 The habit that avoids it is in [keep the wrong things out of a download](/guides/keep-wrong-things-out/).
 
-## A mob you kill or bucket can still appear
+## A mob or item that vanishes can stay in the copy
 
-A download keeps the mobs your client saw, and it keeps them even once they are gone. Kill a mob while a download is running, or scoop one into a bucket, and the copy can still hold it where you last saw it.
+A download keeps the mobs your client saw, and some of them stay in the copy once they are gone. Scoop a mob into a bucket while a download is running, and the copy can still hold it where you last saw it.
 
-Your client is told a mob is gone, but never why. It cannot tell one you killed from one that only wandered out of range. A download that dropped every mob it was told had left would lose the ones that had simply walked off, so it keeps what it saw. It is the same reason a mount ridden between dimensions is saved in both.
+Your client is told a mob is gone, but not always why. When the server also announces a death, the download leaves the mob out, so a mob you kill in view is not saved. A bucket is never announced, and neither is a Creeper that explodes or a mob that turns into another kind. Such a mob looks the same as one that only walked out of view. Dropping every mob that left would lose the ones that walked off, so the download keeps what it saw. It is the same reason a mount ridden between dimensions is saved in both.
 
-Nothing is lost. The copy holds one mob that is no longer there.
+A killed mob is still kept in a few cases: when it was already in view as you started the download, when the download had already written it, when it is still dying as the download ends, when it was riding something and is saved with it, or when a server plugin hides mobs' health.
+
+In ReplayMod and Flashback, a mob the replay shows dying is left out of the download, as on a live server. So are snowballs and eggs that hit something (a 1.10 server does not announce those), fireworks that go off, and loose items that disappear at a working Hopper. Items and arrows a player picked up are left out in ReplayMod. In Flashback they stay in the download. In ReplayMod's Quick Mode only the Hopper case applies, so killed mobs and picked-up items stay as well.
+
+After you have stood in one place for a while, **"Clean Up Mobs When Standing Still"** also leaves out everyday mobs that go out of view, a fish you scooped into a bucket among them. It does nothing in replay playback, so mobs that despawned during the recording stay in the download. See [mobs left out after you stand still](/concepts/mob-cleanup/).
+
+Nothing is lost. The copy holds a mob that is no longer there.

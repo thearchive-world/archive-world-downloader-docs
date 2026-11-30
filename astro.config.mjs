@@ -73,6 +73,7 @@ export default defineConfig({
           { label: 'Why machines and redstone load stopped', slug: 'concepts/machines-load-stopped' },
           { label: 'How filled Maps are saved', slug: 'concepts/maps' },
           { label: 'How coverage is measured', slug: 'concepts/coverage-measurement' },
+          { label: 'Mobs left out after you stand still', slug: 'concepts/mob-cleanup' },
           { label: 'How other mods affect a download', slug: 'concepts/other-mods' },
         ]},
         { label: 'Contributing', items: [
