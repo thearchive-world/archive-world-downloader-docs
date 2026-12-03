@@ -54,7 +54,7 @@ What to click, and the backup that gives you a way back, are covered in [resume 
 
 ## What a crash keeps
 
-A Map's picture is written to disk the moment you see it rather than at the end, so a download cut short by a crash keeps every Map it had already seen. [Recovering it](/guides/download-failed/) adds to that rather than starting the Maps over.
+A Map's picture is written to disk the moment you see it rather than at the end, so a download cut short by a crash keeps every Map it had already seen. The picture is also written before the container or Item Frame that holds the Map. A crash while the download saves is then far less likely to leave a Map you saw blank. [Recovering the download](/guides/download-failed/) adds to that rather than starting the Maps over.
 
 ## A downloaded Map gives away no locations
 

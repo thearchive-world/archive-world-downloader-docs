@@ -39,11 +39,10 @@ All three count what the mod recorded, not what reached disk. A chunk whose writ
 
 Stop the download and the dot turns gray. A bar appears under the line, labeled with the stage the save is working on:
 
-- **"chunks"** writes the terrain and the entities.
-- **"maps"** writes the pictures of the filled Maps you saw. A download that saw none goes straight from chunks to compressing.
+- **"chunks"** writes the terrain, the entities, and the pictures of the filled Maps you saw.
 - **"compressing"** writes the shareable `.zip` beside the folder. It runs only with **"Backup After Downloading"** on, and it is skipped when the save hit an error.
 
-The percentage belongs to the stage rather than to the save as a whole. It fills to 100, then starts again at 0 under the next label, up to three times. The first stage also tends to open well above 0, because the mod has been writing to disk all along and most of that work is already done by the time you stop.
+The percentage belongs to the stage rather than to the save as a whole. It fills to 100, then starts again at 0 if **"compressing"** follows. The first stage also tends to open well above 0, because the mod has been writing to disk all along and most of that work is already done by the time you stop.
 
 ## Leaving while the save runs
 
