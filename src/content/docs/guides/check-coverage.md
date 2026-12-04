@@ -56,6 +56,8 @@ A newly placed container can stay outlined after you open it, when **Keep Chunks
 
 An outline that stays after you did open the container is one of two cases. If a chat line said the container won't be saved as it is now, it is the case above. So is a container in the same situation that got no line, since the line comes only once. Neither a second open nor the wait below clears that outline. Any other outline that stays means the open was missed, and a second open after the wait clears it. Close the container and look at it: if the outline is gone, the contents are in the download, and if it is still there, nothing was saved.
 
+Sometimes the mod skips a container you open. A toast then says the container was not saved and asks you to stop opening containers and menus for 20 seconds. After that the skipped containers turn yellow, and the last one blinks for five seconds. Those are the ones to open again. The yellow is the **"Skipped Container Color"** setting in the [Interface reference](/reference/config/interface/). Minecraft 1.14.4 and 1.15.2 on Fabric draw no outline, so there you get only the toast.
+
 Twenty seconds without right-clicking a container clears the stale click, and everything you open after that records normally. Give it half a minute to be safe. Opening a container during the wait starts it over, so leave the containers alone until the time is up. Then go back and open the containers that stayed outlined, and each outline clears as you do.
 
 One habit works against you. Clicking the Chest that refused you keeps that stale click fresh, and clicking it again is what most people do when a Chest will not open. Leave it alone, wait, and then carry on with the containers you can open.
