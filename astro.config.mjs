@@ -6,6 +6,7 @@ import starlightLinksValidator from 'starlight-links-validator';
 export default defineConfig({
   site: 'https://wdl.docs.thearchive.world',
   base: '/',
+  scopedStyleStrategy: 'where',
   integrations: [
     starlight({
       title: 'Archive World Downloader',

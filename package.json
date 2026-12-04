@@ -13,13 +13,13 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.42.2",
-    "astro": "^7.3.3",
-    "sharp": "^0.35.3"
+    "@astrojs/starlight": "^0.43.2",
+    "astro": "^7.4.14",
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.10",
-    "starlight-links-validator": "^0.26.0",
+    "@astrojs/check": "^0.9.12",
+    "starlight-links-validator": "^0.27.1",
     "typescript": "^6.0.3"
   },
   "allowScripts": {
