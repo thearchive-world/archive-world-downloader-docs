@@ -11,7 +11,7 @@ Where the HUD sits and how it is drawn are yours to set. The HUD section of the 
 
 Out of the box the HUD is a single line, and it opens with a dot that reports the state: red while the download records, gray while it saves. A teal check replaces the dot once the save has finished.
 
-The time beside it is how long the download has been recording, as minutes and seconds. It stops the moment you stop the download, so it never counts the save. Minutes are not rolled up into hours, so an hour and a minute into a download it reads `61:01`.
+The time beside it is how long the download has been recording, as minutes and seconds. From an hour on it shows the hours too, so an hour, a minute and a second into a download it reads `1:01:01`. It stops the moment you stop the download, so it never counts the save.
 
 The line ends with the word **"chunks"** and how many are saved. That count is shortened once it passes 9999, so 12999 reads `12.9k`.
 
