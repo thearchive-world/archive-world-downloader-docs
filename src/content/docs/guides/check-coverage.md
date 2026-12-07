@@ -40,7 +40,7 @@ One of these you opened can still lose its contents: the items are written onto 
 
 A villager with trades to offer is outlined the same way, and its outline clears when you open its trade screen. An adult villager with a profession and a Wandering Trader are outlined; a baby, an unemployed villager, or a nitwit has nothing to trade and never is. The box sits below the villager's head rather than around all of it, so a trading-hall roof or a trapdoor overhead cannot hide it.
 
-These outlines follow the **Entities** setting like the carried containers above, and saving the trades needs **Containers** on as well. With **Entities** on and **Containers** off a tradeable villager stays outlined while opening it saves nothing, the stuck outline those containers leave in that combination, cleared the same way. A villager whose chunk was never saved loses the trades you opened and is reported as a partial download, like a vehicle whose surroundings went unsaved; walk back to it while you are still there, and the chunk saves the villager with its trades.
+These outlines follow the **Entities** setting like the carried containers above, and saving the trades needs **Containers** on as well. With **Entities** on and **Containers** off, a tradeable villager stays outlined and opening it saves nothing. Its outline clears the way a carried container's does. A villager whose chunk was never saved loses the trades you opened and is reported as a partial download, like a vehicle whose surroundings went unsaved; walk back to it while you are still there, and the chunk saves the villager with its trades.
 
 ### An outline that will not clear
 
