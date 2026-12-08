@@ -50,6 +50,8 @@ Three more things carry contents the mod cannot read any other way, and each is 
 
 A Jukebox or a Beehive that was already in the world when you arrived is the one case with no remedy. The mod can record only a disc you put in yourself and a hive you place yourself, and neither block is ever outlined, so a Jukebox spinning a disc in someone else's base is saved empty with nothing to tell you.
 
+On Minecraft 26.4, a Chest on top of a Jukebox can feed it discs as a playlist. A disc the playlist moves into the Jukebox is missing from the download, and a disc you put in that the playlist then moves into the Chest can be saved twice.
+
 A newly placed container can stay outlined after you open it, when **Keep Chunks Current** is at Off, or at Nearby in an area you have left. The same goes for a Lectern you put a book on there. Going to another dimension and back counts as leaving. The first time this happens after you start or resume the download, a chat line says so as you close the container, unless **"Show Chat Messages"** is off. To save it, resume this download later and open the container again. Which containers this covers is in the [Download reference](/reference/config/download/#contents).
 
 ### An outline that stays after you opened it
